@@ -1,0 +1,87 @@
+body{
+   background-color: #2d3f29;
+   color:  #e8e9e7;
+}
+h1{
+    font-family: syne,'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-bottom: 0px;
+}
+h3{
+    font-family: Georgia, Times, 'Times New Roman', serif ;
+    margin-bottom: 0px;
+}
+.section{
+    background-color: rgba(6, 12, 46, 0.411);
+    margin: 10px;
+    padding: 7px;
+    border-radius: 7px;
+}
+.subHead{
+    color: #aab2b8;
+    margin-top: 0px;
+
+}
+header{
+    background-color: rgba(6, 12, 46, 0.411);
+    text-align: center;
+    padding: 5px;
+    margin: 4px;
+    margin-bottom: 0px;
+    border-radius: 5px;
+} 
+nav{
+    background-color: rgba(6, 12, 46, 0.411);
+    margin: 2px;
+    border-radius: 10px;
+}
+nav ul{
+    text-align: center;
+    list-style-type: none;
+    text-decoration: none;
+    padding: 10px;
+}
+nav ul li{
+    display: inline;
+    text-decoration: none;
+    padding: 3px;
+   
+}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    background-color: #71816a;
+    padding: 4px;
+    border-radius: 5px;
+}
+nav ul li a:hover{
+    color:  #71816a;
+    background-color: white;
+}
+.btp{
+    color: white;
+    background-color: #71816a;
+    text-decoration: none;
+    margin: 10px;
+    padding: 7px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+.btp:hover{
+    color:  #333a30;
+    background-color: white;
+}
+.image{
+    width: 350px;
+    height: auto;
+    display: block;
+}
+figure{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    margin: 0px;
+}
+
+
+/* #30332d #212b27*/
