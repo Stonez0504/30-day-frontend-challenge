@@ -1,20 +1,34 @@
 body{
-   background-color: #2d3f29;
+   /* background-color: #2d3f29; */
+   /* background-color: #fffdd0; */
+   background-color: #c2ae6c;
    color:  #e8e9e7;
 }
 h1{
     font-family: syne,'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
     margin-bottom: 0px;
 }
+h2{
+    color: #333a30;
+}
+.h2 {
+    color:  #e8e9e7;
+}
 h3{
     font-family: Georgia, Times, 'Times New Roman', serif ;
     margin-bottom: 0px;
 }
 .section{
-    background-color: rgba(6, 12, 46, 0.411);
-    margin: 10px;
-    padding: 7px;
+    /* background-color: rgba(6, 12, 46, 0.411); */
+    background-color: rgb(92, 67, 35);
+    margin: 7px;
+    margin-left: 2px;
+    margin-right: 2px;
+    padding: 10px;
+    padding-top: 4px;
+    padding-bottom: 4px;
     border-radius: 7px;
+    /* text-shadow: 3px 3px 3px rgb(63, 17, 26); */
 }
 .subHead{
     color: #aab2b8;
@@ -22,7 +36,8 @@ h3{
 
 }
 header{
-    background-color: rgba(6, 12, 46, 0.411);
+    /* background-color: rgba(6, 12, 46, 0.411); */
+    background-color: rgb(92, 67, 35);
     text-align: center;
     padding: 5px;
     margin: 4px;
@@ -30,7 +45,8 @@ header{
     border-radius: 5px;
 } 
 nav{
-    background-color: rgba(6, 12, 46, 0.411);
+    background-color: rgb(92, 67, 35);
+    /* background-color: rgba(6, 12, 46, 0.411); */
     margin: 2px;
     border-radius: 10px;
 }
@@ -49,7 +65,8 @@ nav ul li{
 nav ul li a{
     text-decoration: none;
     color: white;
-    background-color: #71816a;
+    /* background-color: #71816a; */
+    
     padding: 4px;
     border-radius: 5px;
 }
@@ -82,6 +99,41 @@ figure{
     width: 100%;
     margin: 0px;
 }
+figcaption{
+    color: #333a30;
+}
+table{
+    color: #333a30;
+    border: 2px solid black;
 
+}
+.edu{
+    color: #333a30;
+ 
+
+}
+.arr{
+    color: #333a30;
+}
+form{
+    color: #333a30;
+}
+fieldset{
+    border: 1px solid #333a30;
+    border-radius: 7px;
+}
+.submitButton{
+    color: white;
+    background-color: #71816a;
+    text-decoration: none;
+    margin: 10px;
+    padding: 7px;
+    border-radius: 10px;
+    font-size: 14px;
+}
+.phone, .mail{
+    position: relative;
+    top: 8px;
+}
 
 /* #30332d #212b27*/
