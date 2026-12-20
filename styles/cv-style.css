@@ -3,6 +3,7 @@ body{
    /* background-color: #fffdd0; */
    background-color: #c2ae6c;
    color:  #e8e9e7;
+   margin: 0px;
 }
 h1{
     font-family: syne,'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
@@ -43,6 +44,9 @@ header{
     margin: 4px;
     margin-bottom: 0px;
     border-radius: 5px;
+    /* border-style:outset ;
+    border-color: #aab2b8; */
+    /* box-shadow: coral; */
 } 
 nav{
     background-color: rgb(92, 67, 35);
@@ -71,8 +75,13 @@ nav ul li a{
     border-radius: 5px;
 }
 nav ul li a:hover{
-    color:  #71816a;
+    /* color:  #71816a; */
+    color: #333a30;
     background-color: white;
+    /* font-family: Arial, Helvetica, sans-serif ;
+    font-style: oblique; */
+    font-weight: 300;
+    
 }
 .btp{
     color: white;
@@ -86,6 +95,7 @@ nav ul li a:hover{
 .btp:hover{
     color:  #333a30;
     background-color: white;
+   
 }
 .image{
     width: 350px;
@@ -121,6 +131,7 @@ form{
 fieldset{
     border: 1px solid #333a30;
     border-radius: 7px;
+    width: 400px;
 }
 .submitButton{
     color: white;
