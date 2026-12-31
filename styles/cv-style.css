@@ -4,6 +4,10 @@ body{
    background-color: #c2ae6c;
    color:  #e8e9e7;
    margin: 0px;
+   font-size: 1.125rem;
+}
+*{
+    box-sizing: border-box;
 }
 h1{
     font-family: syne,'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
@@ -90,11 +94,13 @@ nav ul li a:hover{
     margin: 10px;
     padding: 7px;
     border-radius: 6px;
-    font-size: 14px;
+    font-size: 1.1rem; /* 14px */
+    
 }
 .btp:hover{
     color:  #333a30;
     background-color: white;
+    text-transform: capitalize;
    
 }
 .image{
@@ -132,6 +138,7 @@ fieldset{
     border: 1px solid #333a30;
     border-radius: 7px;
     width: 400px;
+
 }
 .submitButton{
     color: white;
@@ -140,11 +147,17 @@ fieldset{
     margin: 10px;
     padding: 7px;
     border-radius: 10px;
-    font-size: 14px;
+    font-size: 0.875rem;
 }
+/* .contact{
+    margin: 10px;
+} */
 .phone, .mail{
     position: relative;
     top: 8px;
+}
+section{
+    margin: 10px;
 }
 
 /* #30332d #212b27*/

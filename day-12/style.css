@@ -1,0 +1,163 @@
+body{
+    /* background-color: #2d3f29; */
+    /* background-color: #fffdd0; */
+    /* background-color: #c2ae6c; */
+    background-image:url("circuit-img.jpg");
+    background-size: contain;
+    background-position: center;
+    color:  #e8e9e7;
+    margin: 0px;
+    font-size: 1.125rem;
+ }
+ h1{
+     font-family: syne,'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+     margin-bottom: 0px;
+ }
+ h2{
+     color: #333a30;
+ }
+ .h2 {
+     color:  #e8e9e7;
+ }
+ h3{
+     font-family: Georgia, Times, 'Times New Roman', serif ;
+     margin-bottom: 0px;
+ }
+ .section{
+     /* background-color: rgba(6, 12, 46, 0.411); */
+     background-color: rgb(92, 67, 35);
+     margin: 7px;
+     margin-left: 2px;
+     margin-right: 2px;
+     padding: 10px;
+     padding-top: 4px;
+     padding-bottom: 4px;
+     border-radius: 7px;
+     /* text-shadow: 3px 3px 3px rgb(63, 17, 26); */
+ }
+ .subHead{
+     color: #aab2b8;
+     margin-top: 0px;
+ 
+ }
+ header{
+     /* background-color: rgba(6, 12, 46, 0.411); */
+     background-color: rgb(92, 67, 35);
+     text-align: center;
+     padding: 5px;
+     margin: 4px;
+     margin-bottom: 0px;
+     border-radius: 5px;
+     /* border-style:outset ;
+     border-color: #aab2b8; */
+     /* box-shadow: coral; */
+ } 
+ nav{
+     background-color: rgb(92, 67, 35);
+     /* background-color: rgba(6, 12, 46, 0.411); */
+     margin: 2px;
+     border-radius: 10px;
+ }
+ nav ul{
+     text-align: center;
+     list-style-type: none;
+     text-decoration: none;
+     padding: 10px;
+ }
+ nav ul li{
+     display: inline;
+     text-decoration: none;
+     padding: 3px;
+    
+ }
+ nav ul li a{
+     text-decoration: none;
+     color: white;
+     /* background-color: #71816a; */
+     
+     padding: 4px;
+     border-radius: 5px;
+ }
+ nav ul li a:hover{
+     /* color:  #71816a; */
+     color: #333a30;
+     background-color: white;
+     /* font-family: Arial, Helvetica, sans-serif ;
+     font-style: oblique; */
+     font-weight: 300;
+     
+ }
+ .btp{
+     color: white;
+     background-color: #71816a;
+     text-decoration: none;
+     margin: 10px;
+     padding: 7px;
+     border-radius: 6px;
+     font-size: 1.1rem; /* 14px */
+     
+ }
+ .btp:hover{
+     color:  #333a30;
+     background-color: white;
+     text-transform: capitalize;
+    
+ }
+ .image{
+     width: 350px;
+     height: auto;
+     display: block;
+ }
+ figure{
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     width: 100%;
+     margin: 0px;
+ }
+ figcaption{
+     color: #333a30;
+ }
+ table{
+     color: #333a30;
+     border: 2px solid black;
+ 
+ }
+ .edu{
+     color: #333a30;
+  
+ 
+ }
+ .arr{
+     color: #333a30;
+ }
+ form{
+     color: #333a30;
+ }
+ fieldset{
+     border: 1px solid #333a30;
+     border-radius: 7px;
+     width: 400px;
+ 
+ }
+ .submitButton{
+     color: white;
+     background-color: #71816a;
+     text-decoration: none;
+     margin: 10px;
+     padding: 7px;
+     border-radius: 10px;
+     font-size: 0.875rem;
+ }
+ /* .contact{
+     margin: 10px;
+ } */
+ .phone, .mail{
+     position: relative;
+     top: 8px;
+ }
+ section{
+     margin: 10px;
+ }
+ 
+ /* #30332d #212b27*/
